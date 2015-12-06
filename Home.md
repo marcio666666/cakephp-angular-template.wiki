@@ -22,4 +22,5 @@ O front-end é responsável por coletar a entrada do usuário e processá-la par
 ##Tarefas para fazer
 * [X] Instalar o banco MySQL
 * [X] Instalar o CakePHP v1.3
+* [ ] Preparar o ambiente REST
 * [ ] Instalar o template SB Admin v2 para AngularJS
