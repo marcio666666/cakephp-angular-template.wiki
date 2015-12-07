@@ -24,6 +24,7 @@ O front-end é responsável por coletar a entrada do usuário e processá-la par
 * [X] Instalar o CakePHP v1.3
 * [X] Preparar o ambiente REST
 * [ ] Instalar o template SB Admin v2 para AngularJS
+* [ ] Criar o bake template para criar o CRUD exportável para uso com o SB Admin
 
 ##Notas importantes
 > Para poder requisitar dados no ambiente REST, o padrão da URL deve ser:
