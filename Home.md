@@ -22,5 +22,10 @@ O front-end é responsável por coletar a entrada do usuário e processá-la par
 ##Tarefas para fazer
 * [X] Instalar o banco MySQL
 * [X] Instalar o CakePHP v1.3
-* [ ] Preparar o ambiente REST
+* [X] Preparar o ambiente REST
 * [ ] Instalar o template SB Admin v2 para AngularJS
+
+##Notas importantes
+> Para poder requisitar dados no ambiente REST, o padrão da URL deve ser:
+> https://[host]/[appdir]/[controller]/[action]/page:[page_number].[extension].
+> Ex.: https://localhost/myapp/users/index/page:3.json
